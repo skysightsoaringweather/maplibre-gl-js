@@ -94,7 +94,7 @@
     "glob": "^15.0.2",
     "globals": "^17.15.0",
     "is-builtin-module": "^5.0.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "junit-report-builder": "^5.1.2",
     "minimist": "^1.2.8",
     "mock-geolocation": "^1.0.11",
